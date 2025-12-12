@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Atmosphere | Weather App</title>
+    <link rel="stylesheet" href="design.css">
+    <script src="scripts/controller.js" type="module"></script>
+</head>
+<body>
+
+    <div class="card">
+        <h2>Atmosphere</h2>
+        
+        <div class="search-box">
+            <input type="text" id="city-input" placeholder="Search City..." autocomplete="off">
+            <button id="search-btn">Search</button>
+        </div>
+
+        <!-- STATE 1: Loading Spinner -->
+        <div id="loader" class="loader hidden"></div>
+
+        <!-- STATE 2: Error Message -->
+        <div id="error-msg" class="error hidden">City not found. Please try again.</div>
+
+        <!-- STATE 3: Weather Data -->
+        <div id="weather-container" class="weather-info">
+            <h3 id="city-name"></h3>
+            <img id="weather-icon" src="" alt="weather-icon" class="image hidden">
+            <div class="temp" id="temperature"></div>
+            <div class="condition" id="condition-text"></div>
+        </div>
+    </div>
+
+</body>
+</html>
